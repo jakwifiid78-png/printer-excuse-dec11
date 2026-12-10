@@ -1,7 +1,7 @@
 """The Printer Excuse Open entry for make.fun."""
 import os
 
-# One line, 131 characters, no trailing newline.
+# One line, 131 characters, no trailing newline (entry text).
 ENTRY = (
     "It printed memes all morning, but the moment my deadline appeared, "
     "it entered witness protection and denied ever meeting my laptop."
