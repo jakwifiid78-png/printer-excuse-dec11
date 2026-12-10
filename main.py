@@ -1,12 +1,19 @@
-"""The Printer Excuse Open entry for make.fun."""
-import os
+"""Emit the one-line printer excuse entry for the make.fun contest."""
 
-# One line, 131 characters, no trailing newline (entry text).
+from pathlib import Path
+
 ENTRY = (
     "It printed memes all morning, but the moment my deadline appeared, "
     "it entered witness protection and denied ever meeting my laptop."
 )
 
-os.makedirs("/output", exist_ok=True)
-with open("/output/entry.txt", "w", encoding="utf-8", newline="") as f:
-    f.write(ENTRY)
+
+def main() -> None:
+    output_dir = Path("/output")
+    output_dir.mkdir(parents=True, exist_ok=True)
+    target = output_dir / "entry.txt"
+    target.write_text(ENTRY, encoding="utf-8", newline="")
+
+
+if __name__ == "__main__":
+    main()
